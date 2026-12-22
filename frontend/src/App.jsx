@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import './App.css'
+const API_BASE_URL = "https://ai-production-incident-commander.onrender.com"
 
 // -----------------------------------
 // SIDEBAR
@@ -945,7 +946,7 @@ function IncidentMemoryPage() {
         setMemoryError("")
 
         const response = await fetch(
-          "http://127.0.0.1:8000/incidents/memory"
+          `${API_BASE_URL}/incidents/memory`
         )
 
         if (!response.ok) {
@@ -1235,7 +1236,7 @@ function App() {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:8000/investigate",
+        `${API_BASE_URL}/investigate`,
         {
           method: "POST",
           headers: {
