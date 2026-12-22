@@ -1,0 +1,576 @@
+{
+    "incidents": [
+        {
+            "incident_id": "03673e0c-c21b-4459-8b96-a62e2f768ed5",
+            "timestamp": "2026-11-24T17:59:06",
+            "incident_summary": "Multiple payment processing failures due to configuration, runtime, and connection errors.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file exists and is correct",
+                "Inspect payment processing function for bugs",
+                "Check database connectivity and credentials"
+            ]
+        },
+        {
+            "incident_id": "4ecb35a4-517d-49d4-aefb-f2e4ab6ffbff",
+            "timestamp": "2026-11-24T18:32:28",
+            "incident_summary": "Multiple payment processing failures observed, including missing database configuration, connection errors, and unexpected runtime errors.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or environment variable",
+                "RuntimeError: Unexpected internal payment processing error",
+                "ConnectionError: Database connection failure due to network or credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file and environment variables",
+                "Test database connectivity from application host",
+                "Inspect recent commits or code changes around payment processing"
+            ]
+        },
+        {
+            "incident_id": "5febd14e-d233-470a-838b-6c5149d62632",
+            "timestamp": "2026-12-21T16:44:29",
+            "incident_summary": "Multiple payment processing failures due to database configuration and connectivity issues.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception",
+                "ConnectionError: Database connection failure, possibly due to network or credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file",
+                "Check database connectivity",
+                "Review payment processing code for exception handling"
+            ]
+        },
+        {
+            "incident_id": "cde14383-e36d-4b07-8317-fe72a7b9c714",
+            "timestamp": "2026-12-21T17:26:28",
+            "incident_summary": "Multiple payment processing failures due to configuration, runtime, and connection errors.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing or corrupted database configuration file or environment variable",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception or bug",
+                "ConnectionError: Database connectivity issue, such as network failure or incorrect credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file",
+                "Check database connectivity and credentials",
+                "Review recent code changes and logs"
+            ]
+        },
+        {
+            "incident_id": "6a95c8c6-43f3-45ac-8e96-43813d37158b",
+            "timestamp": "2026-12-21T17:29:15",
+            "incident_summary": "Multiple payment processing failures due to configuration, runtime, and database connection errors observed during a short period.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file and environment variables",
+                "Review recent commits or deployments for changes to payment logic",
+                "Test database connectivity from the application host"
+            ]
+        },
+        {
+            "incident_id": "b981690a-c9d2-49fd-80ef-3fdad8841192",
+            "timestamp": "2026-12-21T17:33:42",
+            "incident_summary": "Multiple payment processing failures due to database configuration and connection issues.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration",
+                "RuntimeError: Unexpected internal payment processing error",
+                "ConnectionError: Database connection failure due to network or credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file exists and is correct",
+                "Check database connection settings and network connectivity",
+                "Inspect payment processing code for unhandled exceptions"
+            ]
+        },
+        {
+            "incident_id": "ceef7b2b-ac5a-475d-8bd0-e0aa79e2448b",
+            "timestamp": "2026-12-21T17:38:41",
+            "incident_summary": "Multiple payment processing failures due to configuration, runtime, and database connection errors.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connectivity issue, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file exists and is correctly loaded.",
+                "Check database connection parameters and network reachability.",
+                "Review process_payment code for unhandled exceptions."
+            ]
+        },
+        {
+            "incident_id": "9b232e59-32bd-4f76-9aef-428b0ff70b7c",
+            "timestamp": "2026-12-21T18:17:39",
+            "incident_summary": "Multiple payment processing failures due to configuration, runtime, and connection errors observed.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to an unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credential issues."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify that the database configuration file exists and contains valid settings.",
+                "Test database connectivity from the application host to ensure network and credentials are correct.",
+                "Review the payment processing code for unhandled exceptions and potential bugs."
+            ]
+        },
+        {
+            "incident_id": "e0296c9f-c1fd-42df-9ed8-b61d9aecb853",
+            "timestamp": "2026-12-21T19:42:50",
+            "incident_summary": "Multiple payment processing failures due to configuration, runtime, and connection errors observed.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify that the database configuration file exists and contains correct settings.",
+                "Check database connectivity and network from the application host.",
+                "Review the payment processing code for unhandled exceptions and error handling logic."
+            ]
+        },
+        {
+            "incident_id": "3fb09ac7-db10-47b0-a644-d2870e999d35",
+            "timestamp": "2026-12-21T19:48:27",
+            "incident_summary": "Multiple payment processing failures observed, each with a distinct exception type.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration",
+                "RuntimeError: Unexpected internal error in payment logic",
+                "ConnectionError: Database connection failure due to network or credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file",
+                "Test database connectivity",
+                "Review recent code commits"
+            ]
+        },
+        {
+            "incident_id": "a263b030-59b5-44c8-8334-92d72500e72b",
+            "timestamp": "2026-12-21T19:49:20",
+            "incident_summary": "Multiple payment processing failures due to missing database configuration, unexpected runtime errors, and database connection issues.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file and environment variables",
+                "Test database connectivity from application host",
+                "Review recent commits for changes affecting payment processing"
+            ]
+        },
+        {
+            "incident_id": "616718c6-6269-4776-a00a-39a0c08e3df7",
+            "timestamp": "2026-12-21T19:50:47",
+            "incident_summary": "Multiple payment processing failures due to configuration, runtime, and database connectivity errors.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file exists and is correct",
+                "Check database service availability and connectivity",
+                "Review payment processing code for unhandled exceptions"
+            ]
+        },
+        {
+            "incident_id": "943c6b25-5a6e-4a3d-b617-75c166591f8e",
+            "timestamp": "2026-12-21T19:55:48",
+            "incident_summary": "Multiple payment processing failures due to database issues",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration",
+                "RuntimeError: Unexpected internal payment processing error due to unhandled exception",
+                "ConnectionError: Database connection failure possibly caused by network or credential issue"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file and environment variables",
+                "Check database server availability and credentials",
+                "Review payment processing code for unhandled exceptions"
+            ]
+        },
+        {
+            "incident_id": "2edfcd18-2e74-4545-9ee3-7738cb871fa5",
+            "timestamp": "2026-12-21T19:56:48",
+            "incident_summary": "Multiple payment processing failures due to configuration and connectivity issues",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file and parameters",
+                "Test database connectivity from application host",
+                "Inspect payment processing code for unhandled exceptions"
+            ]
+        },
+        {
+            "incident_id": "32756443-a241-40ba-b531-cd4d9379d59a",
+            "timestamp": "2026-12-21T19:59:03",
+            "incident_summary": "Multiple payment processing failures due to distinct errors: missing database config, runtime error, and database connection failure.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connectivity issue, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file and parameters",
+                "Test database connectivity and credentials",
+                "Inspect payment processing code for unhandled exceptions"
+            ]
+        },
+        {
+            "incident_id": "ea22b086-881e-4750-ac39-ed67854b6d26",
+            "timestamp": "2026-12-21T19:59:41",
+            "incident_summary": "Multiple payment processing failures due to configuration, runtime, and connection errors.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or environment variable",
+                "RuntimeError: Unexpected internal payment processing error",
+                "ConnectionError: Database connection failure due to network or credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify and reload database configuration files and environment variables",
+                "Test database connectivity and network latency from application host",
+                "Review payment processing code for proper exception handling and logging"
+            ]
+        },
+        {
+            "incident_id": "3a3f6682-bbfc-4719-86e4-55629e8257d9",
+            "timestamp": "2026-12-21T20:00:19",
+            "incident_summary": "Multiple payment processing failures due to distinct errors",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify the database configuration file exists and contains correct credentials",
+                "Check the database server is running and reachable from the application host",
+                "Review recent commits to payment_app.py for potential bugs"
+            ]
+        },
+        {
+            "incident_id": "6d8e1b32-ba72-40b4-af75-1e038a10e011",
+            "timestamp": "2026-12-21T20:10:18",
+            "incident_summary": "Multiple payment processing failures due to missing database configuration, unexpected runtime errors, and database connection issues.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception",
+                "ConnectionError: Database connection failure, possibly due to network or credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file and environment variables",
+                "Inspect process_payment function for error handling logic",
+                "Test database connectivity and credentials from the application host"
+            ]
+        },
+        {
+            "incident_id": "4c1c9942-f943-4caf-a411-9117c40f7396",
+            "timestamp": "2026-12-22T14:19:02",
+            "incident_summary": "Multiple payment processing failures due to missing DB configuration, unexpected runtime errors, and database connection issues.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal payment processing error, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify DB configuration file",
+                "Check database connectivity",
+                "Review recent code changes"
+            ]
+        },
+        {
+            "incident_id": "3be2419e-2dcc-42d8-b5e9-55bf0a3b6c5c",
+            "timestamp": "2026-12-22T16:53:49",
+            "incident_summary": "Multiple payment processing failures observed, involving configuration, runtime, and database connection errors.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or environment variable",
+                "RuntimeError: Unexpected internal error in payment logic",
+                "ConnectionError: Database connection failure due to network or credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file and environment variables",
+                "Check database connectivity and credentials",
+                "Review recent code changes or deployments affecting payment processing"
+            ]
+        },
+        {
+            "incident_id": "d0c78a85-da91-4c03-a6de-508b528ade86",
+            "timestamp": "2026-12-22T16:59:09",
+            "incident_summary": "Multiple payment processing failures observed, involving configuration, runtime, and database connection errors.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or environment variable.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file and environment variables",
+                "Check database server availability and network connectivity",
+                "Inspect process_payment code for potential bugs causing RuntimeError"
+            ]
+        },
+        {
+            "incident_id": "aff1e308-cfe8-43d0-9c65-a5941f026b6b",
+            "timestamp": "2026-12-22T17:26:28",
+            "incident_summary": "Multiple payment requests failed due to database configuration, connection, and runtime errors.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception",
+                "ConnectionError: Database connection failure, possibly due to network or credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database configuration file exists and is correct",
+                "Check database connectivity and credentials",
+                "Review payment processing code for unhandled exceptions"
+            ]
+        },
+        {
+            "incident_id": "a15dc077-858d-4277-be92-2697a52a9407",
+            "timestamp": "2026-12-22T17:28:30",
+            "incident_summary": "Multiple payment processing failures due to missing database configuration, unexpected runtime errors, and connection failures.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration",
+                "RuntimeError: Unexpected internal error in payment logic",
+                "ConnectionError: Database connection failure due to network or credentials"
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database config file",
+                "Check database server availability",
+                "Inspect code around process_payment for bugs"
+            ]
+        },
+        {
+            "incident_id": "e164a163-45fc-4609-9781-1d8edc411947",
+            "timestamp": "2026-12-22T17:31:51",
+            "incident_summary": "Multiple payment processing failures due to configuration, runtime, and connection errors",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration.",
+                "RuntimeError: Unexpected internal payment processing error due to unhandled exception.",
+                "ConnectionError: Database connection failure possibly caused by network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify that the database configuration file exists and contains valid settings.",
+                "Review the code at line 36 for potential bugs or unhandled exceptions.",
+                "Test connectivity to the database server from the application host."
+            ]
+        },
+        {
+            "incident_id": "3348754f-0811-44c3-8e4b-5b8f40172c04",
+            "timestamp": "2026-12-22T17:35:06",
+            "incident_summary": "Multiple payment processing failures due to distinct errors",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal payment processing error, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify that the database configuration file exists and contains correct credentials.",
+                "Test database connectivity from the application host to ensure network and credentials are valid.",
+                "Review recent code changes around the payment processing function for unhandled exceptions."
+            ]
+        },
+        {
+            "incident_id": "4dc428e1-e691-4424-aca9-b7114b85d206",
+            "timestamp": "2026-12-22T17:40:59",
+            "incident_summary": "Multiple payment processing failures due to distinct errors: missing database config, runtime fault, and DB connection issue.",
+            "severity": "MEDIUM",
+            "root_cause": [
+                "ValueError: Missing database configuration file or corrupted configuration leading to failure to load DB settings.",
+                "RuntimeError: Unexpected internal error in payment logic, possibly due to unhandled exception in code.",
+                "ConnectionError: Database connection failure, possibly due to network or credentials."
+            ],
+            "incident_pathway": "normal",
+            "errors_found": [
+                "ValueError: Database configuration is missing",
+                "RuntimeError: Unexpected payment processing error",
+                "ConnectionError: Database connection failed"
+            ],
+            "recommended_checks": [
+                "Verify database config file exists and is loaded",
+                "Inspect payment_app.py lines 33-36 for logic errors",
+                "Check database connectivity and credentials"
+            ]
+        }
+    ]
+}

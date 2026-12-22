@@ -1,0 +1,21 @@
+2026-11-09 21:07:53,534 - INFO - New payment request received
+2026-11-09 21:08:01,395 - INFO - New payment request received
+2026-11-09 21:08:01,395 - ERROR - Payment processing failed
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\Downloads\AI-Production-Incident-Commander\simulator\payment_app.py", line 33, in process_payment
+    raise ValueError("Database configuration is missing")
+ValueError: Database configuration is missing
+2026-11-09 21:08:11,672 - INFO - New payment request received
+2026-11-09 21:08:11,672 - INFO - Payment processed successfully
+2026-11-09 21:08:23,042 - INFO - New payment request received
+2026-11-09 21:08:23,091 - ERROR - Payment processing failed
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\Downloads\AI-Production-Incident-Commander\simulator\payment_app.py", line 36, in process_payment
+    raise RuntimeError("Unexpected payment processing error")
+RuntimeError: Unexpected payment processing error
+2026-11-09 21:08:28,813 - INFO - New payment request received
+2026-11-09 21:08:28,814 - ERROR - Payment processing failed
+Traceback (most recent call last):
+  File "C:\Users\LENOVO\Downloads\AI-Production-Incident-Commander\simulator\payment_app.py", line 30, in process_payment
+    raise ConnectionError("Database connection failed")
+ConnectionError: Database connection failed
